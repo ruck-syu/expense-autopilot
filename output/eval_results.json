@@ -1,0 +1,89 @@
+{
+  "timestamp": "2026-11-27T11:39:08.153485+00:00",
+  "dataset": {
+    "total_rows": 1500,
+    "rules_matched": 1143,
+    "llm_matched": 259,
+    "needs_review": 98,
+    "rules_pct": 76.2
+  },
+  "timings_seconds": {
+    "merge_clean_seconds": 0.1105,
+    "categorise_seconds": 0.2949,
+    "anomalies_and_report_seconds": 0.4392,
+    "total_seconds": 0.8446
+  },
+  "classification": {
+    "eval_rows": 150,
+    "provider_used": "mock",
+    "model_used": "heuristic-v1",
+    "rules_accuracy": 1.0,
+    "rules_correct": 90,
+    "rules_total": 90,
+    "llm_accuracy": 0.8,
+    "llm_correct": 40,
+    "llm_total": 50,
+    "ambiguous_needs_review_rate": 1.0,
+    "ambiguous_correct": 10,
+    "ambiguous_total": 10,
+    "combined_accuracy": 0.9333,
+    "combined_correct": 140,
+    "combined_total": 150
+  },
+  "anomalies": {
+    "DUPLICATE": {
+      "found": 25,
+      "expected": 25,
+      "recall": 1.0,
+      "false_positives": 0,
+      "precision": 1.0
+    },
+    "OVER_LIMIT": {
+      "found": 29,
+      "expected": 30,
+      "recall": 0.9667,
+      "false_positives": 1,
+      "precision": 0.9667
+    },
+    "WEEKEND": {
+      "found": 40,
+      "expected": 40,
+      "recall": 1.0,
+      "false_positives": 0,
+      "precision": 1.0
+    },
+    "MISSING_RECEIPT": {
+      "found": 50,
+      "expected": 50,
+      "recall": 1.0,
+      "false_positives": 0,
+      "precision": 1.0
+    },
+    "overall": {
+      "found": 144,
+      "expected": 145,
+      "recall": 0.9931,
+      "false_positives": 1,
+      "precision": 0.9931
+    }
+  },
+  "learn_loop": {
+    "run1_rules_pct": 76.2,
+    "run1_rules_matched": 1143,
+    "run1_needs_review": 98,
+    "reviewer_rows_fixed": 38,
+    "new_rules_learned": 7,
+    "learned_rule_names": [
+      "Learned: Docusign Esignature",
+      "Learned: Clearwave Wireless",
+      "Learned: Monogram Print Shop",
+      "Learned: Harbourview Auditors",
+      "Learned: Harbourview Residence",
+      "Learned: Brightspark Creative",
+      "Learned: Fiberlink Carrier"
+    ],
+    "run2_rules_pct": 78.73,
+    "run2_rules_matched": 1181,
+    "run2_needs_review": 60
+  }
+}

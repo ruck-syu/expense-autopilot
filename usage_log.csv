@@ -1,0 +1,2 @@
+run_id,timestamp,total_rows,rules_matched_count,llm_matched_count,needs_review_count,rules_pct,llm_provider,llm_model,base_currency,total_spend_base,flagged_rows_count,duplicate_count,over_limit_count,weekend_count,missing_receipt_count,runtime_seconds,source_files,output_path
+run-20261127-114210-e195ea,2026-11-27T11:42:10.921533+00:00,1500,1143,259,98,76.2,mock,heuristic-v1,GBP,475145.04,145,25,30,40,50,0.6148,"corporate_card.xlsx, reimbursements.xlsx, vendor_invoices.csv",output/expense_report.xlsx

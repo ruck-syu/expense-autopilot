@@ -1,0 +1,301 @@
+Invoice Number,Invoice Date,Requested By,Vendor Name,Line Item Description,Invoice Total,Invoice Currency,PO Number
+INV-00001,2025-01-24,Dr Marc Phillips,TAJ HOTELS REF:7752,Executive offsite hotel booking,118.47,GBP,RCPT-71894
+INV-00002,2025-03-14,Abdul Hopkins,TAJ HOTELS INC,Executive offsite hotel booking,259.96,USD,RCPT-37946
+INV-00003,12 Mar 2025,Dylan Young,SUNDRY SUPPLIER 56,Unspecified supplier payment,123.26,GBP,RCPT-90055
+INV-00004,21 Mar 2025,Geoffrey Griffin,STARBUCKS COFFEE REF:8672,Coffee meeting with prospect,99.45,GBP,RCPT-57178
+INV-00005,07 Jan 2025,Abdul Hopkins,HETZNER ONLINE GMBH INC,Dedicated bare-metal build server rental,745.00,GBP,RCPT-45783
+INV-00006,22 Jan 2025,Mr William Gould,HARBOURVIEW AUDITORS INC,SOC2 Type II readiness assessment engagement,742.55,GBP,RCPT-42947
+INV-00007,05 Feb 2025,Mrs Pauline Fuller,FIGMA ORG REF:3897,Product design seats renewal,$468.90,USD,RCPT-92656
+INV-00008,2025-02-11,Mrs Pauline Fuller,FIBERLINK CARRIER REF:1777,Secondary office leased line monthly invoice,135.2,GBP,RCPT-46267
+INV-00009,2025-02-06,William Jennings,GITHUB COPILOT LTD,Source code hosting and CI runners,84.80,GBP,RCPT-83999
+INV-00010,30 Jan 2025,Lesley Wilson-Newman,COPPER KETTLE BISTRO REF:9861,Client hospitality lunch with enterprise account lead,41.39,EUR,RCPT-74668
+INV-00011,2025-02-12,Lesley Wilson-Newman,VODAFONE BUSINESS LTD,Corporate mobile data plan,€153.12,EUR,RCPT-60842
+INV-00012,2025-03-05,Mrs Pauline Fuller,ATLASSIAN CLOUD,Engineering issue tracker licence,91.43,GBP,RCPT-93079
+INV-00013,2025-01-09,Miss Olivia Bryan,VIKING DIRECT REF:6163,Ergonomic desk mats and whiteboard markers,$182.85,USD,RCPT-10085
+INV-00014,2025-03-20,Aaron Harrison,ZOMATO PRO LTD,Working dinner for release support,£64.68,GBP,RCPT-16655
+INV-00015,28 Feb 2025,Ms Jill Morley,MICROSOFT AZURE REF:3999,Managed database and VM hosting,"1,462.74",EUR,RCPT-87096
+INV-00016,2025-01-06,Ms Jill Morley,OLIVE GROVE DELI LTD,Sandwiches and refreshments for quarterly workshop,115.81,GBP,RCPT-74528
+INV-00017,06 Mar 2025,Lesley Wilson-Newman,FIGMA INC LTD,Product design seats renewal,€357.28,EUR,NONE
+INV-00018,2025-03-04,Mrs Julia Harris,VODAFONE BUSINESS,Corporate mobile data plan,108.98,GBP,RCPT-49854
+INV-00019,14 Jan 2025,Abdul Hopkins,UNLISTED PAYEE 13,Miscellaneous charge,189.10,GBP,RCPT-38116
+INV-00020,25 Mar 2025,Wayne Gough,PWC ADVISORY LLP REF:2179,Transfer pricing and compliance review,117.72,USD,RCPT-39016
+INV-00021,31 Jan 2025,Tina Foster,BT BUSINESS REF:4991,Office broadband internet line,$56.68,USD,RCPT-57362
+INV-00022,2025-02-06,Tina Foster,VIKING SUPPLIES LTD,Ergonomic desk mats and whiteboard markers,158.18,USD,RCPT-81761
+INV-00023,05 Mar 2025,Miss Olivia Bryan,SNOWFLAKE DATA REF:8823,Analytics warehouse compute credits,"1,614.40",GBP,RCPT-72781
+INV-00024,2025-03-05,Lesley Wilson-Newman,GRAND CENTRAL INN REF:4175,Overnight lodging for regional sales kickoff,£347.67,GBP,RCPT-59147
+INV-00025,2025-03-19,Mrs Julia Harris,UDEMY COURSE,Python and cloud certification training,$175.89,USD,RCPT-53003
+INV-00026,21 Jan 2025,Miss Olivia Bryan,WEBINARJAM PROMOTIONS LTD,Lead generation webinar promotion package,739.39,GBP,RCPT-51039
+INV-00027,2025-01-19,Dr Lee Green,STARBUCKS UK,Coffee meeting with prospect,£80.30,GBP,RCPT-92278
+INV-00028,2025-03-10,Dr Marc Phillips,FIGMA ORG LTD,Product design seats renewal,320.30,GBP,RCPT-84883
+INV-00029,28 Mar 2025,Ms Lindsey Rees,AMAZON WEB SERVICES LTD,Production cloud compute and S3 storage,"$1,247.22",USD,RCPT-64264
+INV-00030,2025-01-22,Miss Carole Woods,BRITISH AIRWAYS,Return airfare for customer visit,513.67,GBP,RCPT-90775
+INV-00031,2025-02-21,Ruth Hawkins,AZURE CLOUD,Managed database and VM hosting,1552.75,GBP,RCPT-21498
+INV-00032,2025-01-23,Dr Lee Green,VODAFONE UK INC,Corporate mobile data plan,95.98,EUR,RCPT-33485
+INV-00033,2025-02-12,William Jennings,VIKING SUPPLIES INC,Ergonomic desk mats and whiteboard markers,197.08,GBP,RCPT-13232
+INV-00034,2025-03-11,Ruth Hawkins,PRET A MANGER INC,Working lunch during sprint planning,77.32,GBP,RCPT-33715
+INV-00035,25 Mar 2025,William Jennings,DESKWORKS ERGONOMICS INC,"Monitor risers, keyboard trays, and cable clips",184.32,GBP,RCPT-26317
+INV-00036,13 Jan 2025,Brandon Hammond,PYCON TICKET OFFICE,Annual Python developer conference attendee pass,389.77,GBP,RCPT-37713
+INV-00037,2025-03-05,Mrs Lauren Green,VODAFONE UK,Corporate mobile data plan,37.72,GBP,RCPT-82877
+INV-00038,15 Feb 2025,Wayne Gough,COURSERA PLUS INC,Data engineering online course seats,466.28,GBP,RCPT-30260
+INV-00039,2025-02-17,William Jennings,LINKEDIN MARKETING LTD,B2B sponsored lead-gen campaign,$158.38,USD,RCPT-72491
+INV-00040,2025-03-15,Dr Lee Green,DESKWORKS ERGONOMICS REF:4502,"Monitor risers, keyboard trays, and cable clips",£187.16,GBP,RCPT-39968
+INV-00041,2025-01-27,Tina Foster,LINKEDIN ADS REF:5545,B2B sponsored lead-gen campaign,499.75,GBP,RCPT-27259
+INV-00042,2025-03-10,Mrs Lauren Green,BRITISH AIRWAYS INC,Return airfare for customer visit,41.8,USD,RCPT-14733
+INV-00043,2025-02-14,Ms Lindsey Rees,VIKING DIRECT INC,Ergonomic desk mats and whiteboard markers,111.22,USD,RCPT-26671
+INV-00044,11 Mar 2025,Brandon Hammond,CONFLUENT KAFKA CLOUD LTD,Managed event streaming cluster usage,€302.22,EUR,RCPT-22260
+INV-00045,2025-03-17,Ms Jill Morley,LINKEDIN MARKETING INC,B2B sponsored lead-gen campaign,66.64,GBP,RCPT-87970
+INV-00046,2025-01-22,Eleanor Baker,LINKEDIN MARKETING LTD,B2B sponsored lead-gen campaign,"2,441.42",USD,RCPT-19311
+INV-00047,17 Mar 2025,Ms Sheila Evans,UNLISTED PAYEE 435,Miscellaneous charge,183.56,USD,RCPT-19702
+INV-00048,13 Mar 2025,Tina Foster,COURSERA ENTERPRISE INC,Data engineering online course seats,46.15,GBP,
+INV-00049,14 Mar 2025,Wayne Morris,VIKING SUPPLIES INC,Ergonomic desk mats and whiteboard markers,£177.01,GBP,RCPT-25534
+INV-00050,21 Mar 2025,Bernard Wilkins,MISC VENDOR 385,General expense settlement,£89.50,GBP,RCPT-64746
+INV-00051,17 Feb 2025,Mrs Lauren Green,SNOWFLAKE COMPUTING INC,Analytics warehouse compute credits,1452.42,GBP,RCPT-57454
+INV-00052,10 Feb 2025,Bernard Wilkinson-Simpson,LINKEDIN MARKETING LTD,B2B sponsored lead-gen campaign,308.85,GBP,RCPT-35735
+INV-00053,02 Jan 2025,Eleanor Baker,CASH ADVANCE SETTLEMENT 591,Unallocated petty cash clearing,77.9,GBP,RCPT-89235
+INV-00054,21 Mar 2025,Dr Lee Green,DELOITTE LLP,Quarterly statutory audit advisory,629.67,GBP,RCPT-21594
+INV-00055,2025-02-20,Abdul Burton-Patterson,TAJ BENGALURU REF:3251,Executive offsite hotel booking,303.49,EUR,RCPT-44937
+INV-00056,23 Jan 2025,Geoffrey Griffin,BA FLIGHT LONDON,Return airfare for customer visit,£470.48,GBP,RCPT-21093
+INV-00057,2025-03-28,Amanda Hall,GCP BILLING INC,BigQuery and Kubernetes cluster usage,"2,254.49",USD,RCPT-70415
+INV-00058,2025-01-24,Tina Foster,LINKEDIN MARKETING INC,B2B sponsored lead-gen campaign,£713.20,GBP,RCPT-14552
+INV-00059,07 Mar 2025,Megan Taylor,ATLASSIAN CLOUD LTD,Engineering issue tracker licence,125.15,GBP,RCPT-71198
+INV-00060,27 Mar 2025,Bernard Wilkinson-Simpson,UDEMY COURSE REF:7576,Python and cloud certification training,858.96,USD,RCPT-93326
+INV-00061,01 Feb 2025,Tina Foster,TAJ BENGALURU,Executive offsite hotel booking,184.31,EUR,RCPT-87941
+INV-00062,2025-01-28,Brandon Hammond,BA FLIGHT LONDON LTD,Return airfare for customer visit,252.51,GBP,RCPT-80187
+INV-00063,25 Feb 2025,Mrs Pauline Fuller,UDEMY BUSINESS INC,Python and cloud certification training,162.51,USD,RCPT-58655
+INV-00064,2025-03-20,Amanda Hall,PWC ADVISORY LLP INC,Transfer pricing and compliance review,736.11,GBP,RCPT-27918
+INV-00065,17 Mar 2025,Mr William Gould,LINKEDIN MARKETING,B2B sponsored lead-gen campaign,232.29,GBP,RCPT-97516
+INV-00066,17 Mar 2025,Mrs Julia Harris,NORTHSTAR IP ATTORNEYS INC,Trademark filing and patent advisory retainer,128.65,EUR,RCPT-51515
+INV-00067,2025-02-12,Lesley Wilson-Newman,BA FLIGHT LONDON INC,Return airfare for customer visit,207.58,USD,RCPT-99216
+INV-00068,15 Jan 2025,Bethan Oliver,VIKING SUPPLIES REF:9697,Ergonomic desk mats and whiteboard markers,221.28,EUR,RCPT-20407
+INV-00069,04 Feb 2025,Wayne Gough,BOOTHWORK EXHIBITIONS REF:5601,Trade show display banner and stand fabrication,616.34,GBP,RCPT-96237
+INV-00070,2025-02-14,Kathryn Hughes,TAJ BENGALURU,Executive offsite hotel booking,89.99,GBP,RCPT-31443
+INV-00071,14 Jan 2025,Dr Marc Phillips,ATLASSIAN JIRA,Engineering issue tracker licence,£241.49,GBP,RCPT-62468
+INV-00072,07 Jan 2025,Dr Lee Green,TAJ BENGALURU LTD,Executive offsite hotel booking,241.31,GBP,RCPT-16113
+INV-00073,2025-02-04,Abdul Hopkins,HARBOURVIEW RESIDENCE LTD,Serviced apartment stay for week-long implementation,€157.69,EUR,RCPT-78045
+INV-00074,17 Jan 2025,Wayne Gough,GENERAL EXPENSE REF 505,Ad-hoc operational disbursement,179.6,EUR,RCPT-18613
+INV-00075,2025-02-25,Mrs Julia Harris,LOOM VIDEO MESSAGING LTD,Async screen recording team seats,137.92,GBP,RCPT-85191
+INV-00076,20 Jan 2025,Dr Lee Green,VIKING SUPPLIES LTD,Ergonomic desk mats and whiteboard markers,91.16,GBP,RCPT-55332
+INV-00077,27 Feb 2025,Miss Olivia Bryan,LINKEDIN ADS INC,B2B sponsored lead-gen campaign,645.56,GBP,RCPT-42260
+INV-00078,2025-01-15,Bernard Wilkinson-Simpson,PWC CONSULTING INC,Transfer pricing and compliance review,488.95,GBP,RCPT-68024
+INV-00079,05 Mar 2025,Dylan Young,VIKING DIRECT REF:5707,Ergonomic desk mats and whiteboard markers,€172.19,EUR,RCPT-39105
+INV-00080,2025-01-06,Bethan Oliver,BA FLIGHT LONDON LTD,Return airfare for customer visit,313.77,GBP,RCPT-22011
+INV-00081,2025-02-14,Bernard Wilkinson-Simpson,BOOTHWORK EXHIBITIONS INC,Trade show display banner and stand fabrication,596.24,GBP,RCPT-25832
+INV-00082,2025-02-06,Bethan Oliver,PRET A MANGER,Working lunch during sprint planning,34.48,GBP,RCPT-94516
+INV-00083,11 Mar 2025,Catherine Morris,FIGMA INC,Product design seats renewal,€145.06,EUR,RCPT-43852
+INV-00084,2025-03-28,Eleanor Baker,BA FLIGHT LONDON INC,Return airfare for customer visit,158.26,GBP,RCPT-30023
+INV-00085,2025-02-03,Wayne Gough,DELOITTE LLP REF:5784,Quarterly statutory audit advisory,€507.24,EUR,RCPT-97864
+INV-00086,2025-03-21,Amanda Hall,DISHOOM SHOREDITCH,Team dinner after quarterly review,83.70,GBP,RCPT-54241
+INV-00087,2025-02-27,Tina Foster,COPPER KETTLE BISTRO INC,Client hospitality lunch with enterprise account lead,126.68,USD,RCPT-72755
+INV-00088,2025-02-14,Wayne Morris,SLACK TECHNOLOGIES,Team messaging workspace subscription,162.56,USD,RCPT-40974
+INV-00089,2025-02-28,Tina Foster,MONGODB ATLAS CLUSTER REF:4753,Managed document database cluster hosting,"$1,293.66",USD,RCPT-29463
+INV-00090,28 Jan 2025,Amanda Hall,SNOWFLAKE COMPUTING LTD,Analytics warehouse compute credits,1203.55,GBP,RCPT-40046
+INV-00091,2025-01-30,Tina Foster,SLACK PRO,Team messaging workspace subscription,119.29,GBP,RCPT-19531
+INV-00092,12 Mar 2025,Ruth Hawkins,SLACK PRO LTD,Team messaging workspace subscription,369.37,GBP,RCPT-54855
+INV-00093,21 Jan 2025,Graham Wilkinson,MERIDIAN CHAUFFEURS,Airport shuttle transfer for client summit,£388.42,GBP,RCPT-69095
+INV-00094,2025-01-16,Tina Foster,PRET COFFEE INC,Working lunch during sprint planning,222.37,GBP,RCPT-30748
+INV-00095,2025-01-08,Ruth Hawkins,LINKEDIN ADS LTD,B2B sponsored lead-gen campaign,707.08,GBP,RCPT-84917
+INV-00096,2025-02-21,Tina Foster,BT BUSINESS,Office broadband internet line,£153.91,GBP,RCPT-72202
+INV-00097,2025-02-25,Ms Jill Morley,BA FLIGHT LONDON INC,Return airfare for customer visit,630.83,GBP,RCPT-34297
+INV-00098,05 Mar 2025,Mr William Gould,EUROSTAR EXPRESS,Cross-channel high-speed train ticket to Paris,446.73,EUR,RCPT-79522
+INV-00099,25 Feb 2025,Ms Sheila Evans,LINKEDIN ADS REF:4407,B2B sponsored lead-gen campaign,£91.48,GBP,RCPT-60099
+INV-00100,2025-01-13,Tina Foster,CITYFIBRE BROADBAND REF:9396,Dedicated symmetrical office fibre circuit,44.54,GBP,RCPT-30780
+INV-00101,28 Jan 2025,Catherine Morris,VODAFONE UK,Corporate mobile data plan,£313.20,GBP,RCPT-69781
+INV-00102,28 Mar 2025,Ms Sheila Evans,DOCUSIGN ESIGNATURE LTD,Contract digital signature workflow seats,235.47,GBP,RCPT-61857
+INV-00103,2025-02-24,Dr Marc Phillips,BA FLIGHT LONDON REF:7568,Return airfare for customer visit,£301.84,GBP,RCPT-50568
+INV-00104,2025-01-31,Graham Wilkinson,SNOWFLAKE DATA LTD,Analytics warehouse compute credits,83.62,GBP,RCPT-63307
+INV-00105,05 Feb 2025,Wayne Gough,COURSERA PLUS LTD,Data engineering online course seats,731.91,GBP,RCPT-84061
+INV-00106,2025-03-05,Mrs Lauren Green,GITHUB ENTERPRISE REF:2800,Source code hosting and CI runners,167.56,GBP,RCPT-52086
+INV-00107,2025-02-03,Bernard Wilkins,HARVEST ROASTERY CAFE LTD,Breakfast catering for morning partner briefing,35.46,GBP,RCPT-79339
+INV-00108,19 Mar 2025,Mrs Pauline Fuller,STARBUCKS UK INC,Coffee meeting with prospect,64.51,EUR,RCPT-48008
+INV-00109,2025-01-31,Ms Sheila Evans,TAJ BENGALURU INC,Executive offsite hotel booking,277.50,GBP,RCPT-48293
+INV-00110,2025-03-26,Geoffrey Griffin,ATLASSIAN JIRA LTD,Engineering issue tracker licence,251.31,GBP,RCPT-42058
+INV-00111,2025-01-24,Dr Lee Green,SNOWFLAKE DATA REF:4709,Analytics warehouse compute credits,€65.28,EUR,RCPT-98607
+INV-00112,07 Mar 2025,Abdul Burton-Patterson,MERIDIAN CHAUFFEURS,Airport shuttle transfer for client summit,£318.37,GBP,RCPT-38642
+INV-00113,2025-03-05,Catherine Morris,VODAFONE BUSINESS,Corporate mobile data plan,48.4,GBP,RCPT-72749
+INV-00114,13 Mar 2025,Miss Olivia Bryan,PWC CONSULTING REF:4157,Transfer pricing and compliance review,$410.48,USD,RCPT-54129
+INV-00115,21 Feb 2025,Tina Foster,BRITISH AIRWAYS LTD,Return airfare for customer visit,£291.19,GBP,RCPT-49896
+INV-00116,2025-03-20,Mrs Julia Harris,DELOITTE LLP INC,Quarterly statutory audit advisory,332.86,EUR,RCPT-27873
+INV-00117,25 Feb 2025,Catherine Morris,GITHUB COPILOT REF:7446,Source code hosting and CI runners,£171.85,GBP,RCPT-53354
+INV-00118,04 Feb 2025,Aaron Harrison,TAJ HOTELS LTD,Executive offsite hotel booking,210.1,GBP,RCPT-34792
+INV-00119,2025-02-19,Miss Carole Woods,ZOMATO ORDER LTD,Working dinner for release support,£77.32,GBP,RCPT-16299
+INV-00120,23 Jan 2025,Wayne Gough,FIGMA ORG INC,Product design seats renewal,98.09,GBP,RCPT-69967
+INV-00121,03 Mar 2025,Dr Paula Lloyd,UDEMY BUSINESS LTD,Python and cloud certification training,351.80,GBP,RCPT-85949
+INV-00122,24 Mar 2025,Mrs Lauren Green,SNOWFLAKE COMPUTING REF:1535,Analytics warehouse compute credits,$348.15,USD,RCPT-46776
+INV-00123,24 Jan 2025,Mrs Julia Harris,PRET COFFEE REF:8178,Working lunch during sprint planning,42.89,GBP,RCPT-14920
+INV-00124,16 Jan 2025,Ruth Hawkins,LINKEDIN ADS REF:4741,B2B sponsored lead-gen campaign,167.58,EUR,RCPT-83280
+INV-00125,2025-03-11,Bernard Wilkinson-Simpson,PWC ADVISORY LLP REF:8347,Transfer pricing and compliance review,$878.04,USD,RCPT-30903
+INV-00126,2025-01-31,Mrs Julia Harris,LINKEDIN ADS INC,B2B sponsored lead-gen campaign,£315.92,GBP,RCPT-24130
+INV-00127,2025-02-07,Ruth Hawkins,SENTRY ERROR TRACKING INC,Production crash reporting annual plan,200.67,GBP,RCPT-18876
+INV-00128,13 Feb 2025,Ms Lindsey Rees,UDEMY BUSINESS,Python and cloud certification training,467.01,GBP,RCPT-55530
+INV-00129,2025-01-09,Bethan Oliver,LINKEDIN ADS REF:5554,B2B sponsored lead-gen campaign,707.63,GBP,RCPT-32680
+INV-00130,2025-03-06,Miss Olivia Bryan,BRITISH AIRWAYS LTD,Return airfare for customer visit,589.51,GBP,RCPT-27276
+INV-00131,2025-03-14,Bernard Wilkins,RIVERFRONT LODGE LTD,Two-night accommodation during partner audit,258.60,EUR,RCPT-12147
+INV-00132,04 Feb 2025,Mr William Gould,DELOITTE LLP REF:3169,Quarterly statutory audit advisory,67.41,GBP,RCPT-64209
+INV-00133,2025-02-07,Geoffrey Griffin,PRET COFFEE REF:9113,Working lunch during sprint planning,$126.24,USD,RCPT-88737
+INV-00134,25 Mar 2025,Dr Lee Green,HARBOURVIEW AUDITORS INC,SOC2 Type II readiness assessment engagement,344.51,GBP,RCPT-98819
+INV-00135,14 Mar 2025,Mrs Pauline Fuller,DELOITTE LLP REF:3548,Quarterly statutory audit advisory,717.94,GBP,RCPT-54989
+INV-00136,14 Feb 2025,Tina Foster,ATLASSIAN CLOUD INC,Engineering issue tracker licence,€139.31,EUR,RCPT-34592
+INV-00137,20 Feb 2025,Bethan Oliver,ZOOM VIDEO REF:4786,Video conferencing annual seat,"₹6,331.91",INR,RCPT-21890
+INV-00138,2025-01-07,Ms Lindsey Rees,MERIDIAN CHAUFFEURS LTD,Airport shuttle transfer for client summit,98.32,GBP,RCPT-70016
+INV-00139,07 Jan 2025,Abdul Hopkins,VIKING SUPPLIES LTD,Ergonomic desk mats and whiteboard markers,176.02,GBP,RCPT-73534
+INV-00140,2025-02-26,Aaron Harrison,DELOITTE LLP LTD,Quarterly statutory audit advisory,472.51,GBP,RCPT-56525
+INV-00141,24 Mar 2025,Ms Lindsey Rees,BA FLIGHT LONDON INC,Return airfare for customer visit,£327.72,GBP,RCPT-60831
+INV-00142,2025-02-04,Sarah Reed-Walsh,PETTY CASH VOUCHER 196,General office disbursement,175.0,GBP,RCPT-29615
+INV-00143,2025-02-28,William Jennings,STARBUCKS UK REF:6251,Coffee meeting with prospect,61.34,GBP,RCPT-35212
+INV-00144,21 Mar 2025,Dr Paula Lloyd,GOOGLE CLOUD REF:5749,BigQuery and Kubernetes cluster usage,"1,631.10",GBP,RCPT-12427
+INV-00145,14 Mar 2025,Dr Paula Lloyd,PWC CONSULTING REF:1192,Transfer pricing and compliance review,145.50,GBP,RCPT-59045
+INV-00146,2025-03-04,Mrs Pauline Fuller,MONOGRAM PRINT SHOP REF:2169,Bound onboarding handbooks and laminated badges,103.43,GBP,RCPT-43735
+INV-00147,2025-02-25,Megan Taylor,PENMANSHIP SUPPLY CO INC,"Whiteboard markers, sticky notes, and folders",€181.99,EUR,RCPT-64278
+INV-00148,2025-01-16,Lesley Wilson-Newman,UDEMY COURSE REF:8768,Python and cloud certification training,868.66,USD,RCPT-84349
+INV-00149,25 Feb 2025,Eleanor Baker,VODAFONE UK LTD,Corporate mobile data plan,£43.07,GBP,RCPT-95736
+INV-00150,2025-03-20,Abdul Hopkins,SWIGGY FOOD LTD,Late evening team meal,£115.73,GBP,RCPT-63806
+INV-00151,05 Mar 2025,Ms Lindsey Rees,FASTLY CDN SERVICES REF:6205,Global edge cache delivery and TLS termination,1338.33,USD,RCPT-40486
+INV-00152,28 Mar 2025,Tina Foster,LINKEDIN MARKETING REF:3823,B2B sponsored lead-gen campaign,196.73,USD,RCPT-66552
+INV-00153,2025-03-07,Abdul Hopkins,UDEMY BUSINESS LTD,Python and cloud certification training,102.55,GBP,RCPT-95813
+INV-00154,2025-01-15,Amanda Hall,GOOGLE CLOUD LTD,BigQuery and Kubernetes cluster usage,192.49,GBP,RCPT-32661
+INV-00155,19 Feb 2025,Ms Sheila Evans,BRITISH AIRWAYS INC,Return airfare for customer visit,€331.24,EUR,RCPT-75470
+INV-00156,19 Feb 2025,Miss Olivia Bryan,BRITISH AIRWAYS REF:9697,Return airfare for customer visit,60.97,GBP,RCPT-50541
+INV-00157,26 Mar 2025,Kathryn Hughes,KESTREL LEGAL PARTNERS,Commercial SaaS MSA contract redline review,389.3,GBP,RCPT-75251
+INV-00158,28 Mar 2025,Mrs Pauline Fuller,STARBUCKS UK REF:9532,Coffee meeting with prospect,78.27,USD,RCPT-62655
+INV-00159,2025-03-03,Ruth Hawkins,TAJ HOTELS INC,Executive offsite hotel booking,£85.40,GBP,RCPT-90021
+INV-00160,2025-03-05,Geoffrey Griffin,COURSERA ENTERPRISE INC,Data engineering online course seats,"1,241.58",GBP,RCPT-47266
+INV-00161,2025-03-25,Catherine Morris,COURSERA ENTERPRISE,Data engineering online course seats,779.98,EUR,RCPT-24669
+INV-00162,2025-02-25,Eleanor Baker,CLEARWAVE WIRELESS,Backup 5G failover router connectivity plan,156.86,GBP,RCPT-46396
+INV-00163,03 Jan 2025,Dr Marc Phillips,GLOBALCONNECT VOIP LTD,Toll-free conference bridge dial-in charges,$41.39,USD,RCPT-66621
+INV-00164,20 Jan 2025,Bernard Wilkinson-Simpson,VIKING DIRECT LTD,Ergonomic desk mats and whiteboard markers,155.90,GBP,RCPT-80679
+INV-00165,06 Jan 2025,Ms Lindsey Rees,SNOWFLAKE COMPUTING LTD,Analytics warehouse compute credits,604.78,GBP,RCPT-33522
+INV-00166,2025-03-18,Mrs Lauren Green,VODAFONE BUSINESS INC,Corporate mobile data plan,158.11,EUR,RCPT-32402
+INV-00167,2025-01-16,Dylan Young,UNKNOWN COUNTERPARTY 556,Card settlement requiring receipt check,$213.87,USD,RCPT-67166
+INV-00168,07 Feb 2025,Sarah Reed-Walsh,FIGMA ORG INC,Product design seats renewal,458.92,USD,RCPT-20918
+INV-00169,2025-02-10,Tina Foster,TAJ HOTELS,Executive offsite hotel booking,£209.97,GBP,RCPT-24242
+INV-00170,2025-01-22,Mr William Gould,SENTRY ERROR TRACKING INC,Production crash reporting annual plan,293.84,GBP,RCPT-29969
+INV-00171,07 Mar 2025,Aaron Harrison,TAJ BENGALURU,Executive offsite hotel booking,394.70,USD,RCPT-79252
+INV-00172,28 Feb 2025,Eleanor Baker,TAJ BENGALURU,Executive offsite hotel booking,£39.56,GBP,RCPT-92463
+INV-00173,2025-03-17,Bernard Wilkins,AVIS FLEET RENTALS LTD,Compact rental car for three-day dealer tour,222.16,EUR,RCPT-19838
+INV-00174,05 Mar 2025,Mr William Gould,VIKING SUPPLIES,Ergonomic desk mats and whiteboard markers,52.20,EUR,RCPT-87780
+INV-00175,2025-02-14,Dr Lee Green,SENTRY ERROR TRACKING REF:9864,Production crash reporting annual plan,91.82,GBP,RCPT-98546
+INV-00176,2025-03-11,Miss Olivia Bryan,TAJ BENGALURU,Executive offsite hotel booking,589.96,GBP,RCPT-56386
+INV-00177,22 Jan 2025,William Jennings,BRITISH AIRWAYS INC,Return airfare for customer visit,395.44,GBP,RCPT-97970
+INV-00178,13 Feb 2025,Ruth Hawkins,UDEMY BUSINESS,Python and cloud certification training,128.47,GBP,RCPT-90916
+INV-00179,20 Feb 2025,Ms Sheila Evans,UDEMY BUSINESS,Python and cloud certification training,27.79,GBP,RCPT-88025
+INV-00180,08 Jan 2025,Sarah Reed-Walsh,BT BUSINESS REF:6766,Office broadband internet line,153.74,GBP,RCPT-35367
+INV-00181,2025-02-27,Frances Holmes-Lloyd,PWC ADVISORY LLP,Transfer pricing and compliance review,273.94,GBP,N/A
+INV-00182,25 Feb 2025,William Jennings,VIKING SUPPLIES REF:5751,Ergonomic desk mats and whiteboard markers,54.17,GBP,RCPT-93887
+INV-00183,14 Jan 2025,Mrs Pauline Fuller,SKYNET ROAMING SIM LTD,International eSIM data pack for business travel,154.76,GBP,RCPT-15122
+INV-00184,2025-03-18,Dylan Young,COURSERA ENTERPRISE INC,Data engineering online course seats,£208.18,GBP,RCPT-78168
+INV-00185,17 Mar 2025,Geoffrey Griffin,COURSERA ENTERPRISE,Data engineering online course seats,417.12,GBP,RCPT-41058
+INV-00186,2025-03-26,Mrs Lauren Green,TAJ BENGALURU INC,Executive offsite hotel booking,£346.64,GBP,RCPT-58569
+INV-00187,06 Feb 2025,Mrs Julia Harris,LINKEDIN ADS,B2B sponsored lead-gen campaign,$125.09,USD,RCPT-88176
+INV-00188,12 Mar 2025,Ruth Hawkins,AZURE CLOUD LTD,Managed database and VM hosting,1028.47,GBP,RCPT-67445
+INV-00189,2025-02-19,Megan Taylor,PRET A MANGER REF:1051,Working lunch during sprint planning,£117.45,GBP,RCPT-75361
+INV-00190,25 Mar 2025,Eleanor Baker,SWIGGY INSTAMART,Late evening team meal,31.59,EUR,RCPT-25507
+INV-00191,2025-03-21,Megan Taylor,VODAFONE BUSINESS INC,Corporate mobile data plan,117.87,GBP,RCPT-16239
+INV-00192,27 Jan 2025,Amanda Hall,BT BUSINESS LTD,Office broadband internet line,£114.81,GBP,N/A
+INV-00193,14 Jan 2025,Catherine Morris,VIKING DIRECT INC,Ergonomic desk mats and whiteboard markers,$57.53,USD,RCPT-55114
+INV-00194,17 Jan 2025,Ms Lindsey Rees,BT BUSINESS INC,Office broadband internet line,€49.25,EUR,RCPT-11037
+INV-00195,24 Jan 2025,Ms Sheila Evans,DOCUSIGN ESIGNATURE,Contract digital signature workflow seats,268.47,USD,RCPT-72967
+INV-00196,2025-01-30,Aaron Harrison,BA FLIGHT LONDON INC,Return airfare for customer visit,$164.54,USD,RCPT-40377
+INV-00197,2025-02-03,William Jennings,GITHUB ENTERPRISE REF:3247,Source code hosting and CI runners,106.81,GBP,RCPT-31787
+INV-00198,27 Mar 2025,Ms Lindsey Rees,GRAND CENTRAL INN INC,Overnight lodging for regional sales kickoff,70.41,USD,RCPT-18911
+INV-00199,2025-01-27,Graham Wilkinson,FIGMA ORG INC,Product design seats renewal,226.03,GBP,RCPT-81509
+INV-00200,03 Mar 2025,Miss Olivia Bryan,PWC CONSULTING INC,Transfer pricing and compliance review,246.32,GBP,RCPT-99295
+INV-00201,2025-02-17,Ms Jill Morley,MONGODB ATLAS CLUSTER,Managed document database cluster hosting,£606.65,GBP,RCPT-58266
+INV-00202,25 Feb 2025,Ms Sheila Evans,VODAFONE UK LTD,Corporate mobile data plan,37.52,GBP,RCPT-68751
+INV-00203,03 Feb 2025,Kathryn Hughes,ARCHWAY TONER DEPOT REF:4773,Replacement laser printer cartridges and labels,202.75,USD,RCPT-49002
+INV-00204,29 Jan 2025,Bernard Wilkinson-Simpson,TAJ HOTELS LTD,Executive offsite hotel booking,260.28,GBP,RCPT-84852
+INV-00205,2025-02-17,Sarah Reed-Walsh,UDEMY BUSINESS REF:1600,Python and cloud certification training,412.38,GBP,RCPT-39130
+INV-00206,2025-01-23,Ruth Hawkins,COURSERA PLUS LTD,Data engineering online course seats,$789.23,USD,RCPT-78310
+INV-00207,2025-02-13,Miss Carole Woods,UDEMY BUSINESS REF:2119,Python and cloud certification training,530.25,USD,RCPT-35729
+INV-00208,13 Jan 2025,Aaron Harrison,PWC ADVISORY LLP LTD,Transfer pricing and compliance review,347.75,GBP,RCPT-50072
+INV-00209,2025-03-13,Graham Wilkinson,TAJ BENGALURU,Executive offsite hotel booking,248.7,USD,RCPT-23307
+INV-00210,14 Feb 2025,Frances Holmes-Lloyd,BT BUSINESS FIBRE REF:5792,Office broadband internet line,€43.33,EUR,N/A
+INV-00211,2025-01-22,Geoffrey Griffin,OLIVE GROVE DELI LTD,Sandwiches and refreshments for quarterly workshop,52.87,EUR,RCPT-61911
+INV-00212,2025-02-21,Sarah Reed-Walsh,TAJ BENGALURU LTD,Executive offsite hotel booking,$280.08,USD,RCPT-13800
+INV-00213,03 Jan 2025,Eleanor Baker,SUNDRY SUPPLIER 501,Unspecified supplier payment,£117.98,GBP,RCPT-40664
+INV-00214,16 Jan 2025,Dr Paula Lloyd,PRET COFFEE REF:9553,Working lunch during sprint planning,102.12,EUR,RCPT-61100
+INV-00215,25 Mar 2025,Graham Wilkinson,PWC CONSULTING,Transfer pricing and compliance review,660.71,GBP,RCPT-74261
+INV-00216,2025-02-11,Miss Olivia Bryan,FIGMA INC INC,Product design seats renewal,304.45,GBP,RCPT-70654
+INV-00217,31 Jan 2025,Geoffrey Griffin,FIGMA ORG,Product design seats renewal,306.48,GBP,RCPT-79352
+INV-00218,2025-03-20,Nigel Edwards,COURSERA PLUS,Data engineering online course seats,£140.91,GBP,RCPT-61277
+INV-00219,2025-02-17,Nigel Edwards,GARTNER SYMPOSIUM LTD,IT leadership executive summit admission ticket,272.75,GBP,RCPT-66939
+INV-00220,2025-03-25,Eleanor Baker,DELOITTE TAX LTD,Quarterly statutory audit advisory,£269.01,GBP,RCPT-11488
+INV-00221,15 Jan 2025,Mrs Julia Harris,ADROLL RETARGETING LTD,Display retargeting campaign media spend,£431.20,GBP,RCPT-65735
+INV-00222,12 Feb 2025,Bernard Wilkinson-Simpson,LINKEDIN ADS LTD,B2B sponsored lead-gen campaign,$913.75,USD,RCPT-11558
+INV-00223,2025-01-13,William Jennings,GARTNER SYMPOSIUM LTD,IT leadership executive summit admission ticket,$143.48,USD,RCPT-41605
+INV-00224,2025-02-28,Ms Lindsey Rees,FASTLY CDN SERVICES,Global edge cache delivery and TLS termination,"1,562.40",GBP,N/A
+INV-00225,2025-03-14,Abdul Hopkins,ZOMATO ORDER REF:1967,Working dinner for release support,43.8,USD,RCPT-75835
+INV-00226,12 Feb 2025,Kathryn Hughes,MICROSOFT AZURE REF:3222,Managed database and VM hosting,391.69,GBP,RCPT-19132
+INV-00227,09 Jan 2025,Ms Lindsey Rees,TAJ BENGALURU INC,Executive offsite hotel booking,€114.95,EUR,RCPT-55702
+INV-00228,2025-02-19,Amanda Hall,DISHOOM LONDON LTD,Team dinner after quarterly review,70.34,USD,RCPT-66387
+INV-00229,2025-03-20,Wayne Morris,VIKING SUPPLIES LTD,Ergonomic desk mats and whiteboard markers,117.11,USD,RCPT-59227
+INV-00230,2025-01-28,Miss Olivia Bryan,DELOITTE TAX LTD,Quarterly statutory audit advisory,203.42,GBP,RCPT-98977
+INV-00231,19 Mar 2025,Frances Holmes-Lloyd,VIKING SUPPLIES INC,Ergonomic desk mats and whiteboard markers,52.72,GBP,RCPT-87922
+INV-00232,09 Jan 2025,Tina Foster,VIKING SUPPLIES REF:5085,Ergonomic desk mats and whiteboard markers,91.10,GBP,RCPT-43408
+INV-00233,2025-03-05,Brandon Hammond,BT BUSINESS FIBRE LTD,Office broadband internet line,110.57,USD,RCPT-52379
+INV-00234,2025-03-28,Miss Olivia Bryan,VIKING SUPPLIES LTD,Ergonomic desk mats and whiteboard markers,55.04,EUR,RCPT-34760
+INV-00235,2025-01-21,Geoffrey Griffin,LINKEDIN ADS INC,B2B sponsored lead-gen campaign,331.11,GBP,RCPT-76730
+INV-00236,2025-02-24,Lesley Wilson-Newman,LINKEDIN MARKETING LTD,B2B sponsored lead-gen campaign,191.69,GBP,RCPT-51548
+INV-00237,2025-01-24,Wayne Gough,ADROLL RETARGETING,Display retargeting campaign media spend,£529.00,GBP,RCPT-96412
+INV-00238,2025-03-20,Ms Lindsey Rees,SWIGGY FOOD,Late evening team meal,70.11,USD,RCPT-55954
+INV-00239,21 Mar 2025,Bethan Oliver,UDEMY BUSINESS LTD,Python and cloud certification training,167.50,GBP,RCPT-94122
+INV-00240,12 Mar 2025,Mrs Julia Harris,BRITISH AIRWAYS REF:7287,Return airfare for customer visit,677.00,USD,RCPT-36620
+INV-00241,2025-03-10,Dylan Young,DELOITTE TAX,Quarterly statutory audit advisory,£285.38,GBP,RCPT-77104
+INV-00242,2025-03-18,William Jennings,ROYAL OAK BOUTIQUE,Hotel room booking for visiting engineering lead,109.11,GBP,RCPT-40480
+INV-00243,2025-02-27,Mr William Gould,PAPERMILL STATIONERS INC,A4 printer paper reams and legal pads,£177.84,GBP,RCPT-13039
+INV-00244,2025-01-06,Dylan Young,SNOWFLAKE COMPUTING REF:6712,Analytics warehouse compute credits,"$2,107.34",USD,RCPT-18889
+INV-00245,2025-01-27,Mrs Lauren Green,BA FLIGHT LONDON,Return airfare for customer visit,491.15,GBP,RCPT-18688
+INV-00246,2025-02-09,Mrs Lauren Green,PWC CONSULTING INC,Transfer pricing and compliance review,748.43,GBP,RCPT-41483
+INV-00247,2025-01-27,Bethan Oliver,SNOWFLAKE DATA INC,Analytics warehouse compute credits,990.58,GBP,RCPT-71029
+INV-00248,17 Jan 2025,Dr Lee Green,GCP BILLING,BigQuery and Kubernetes cluster usage,£687.42,GBP,RCPT-75012
+INV-00249,2025-01-10,Abdul Hopkins,LINKEDIN ADS INC,B2B sponsored lead-gen campaign,£103.21,GBP,NONE
+INV-00250,2025-02-05,Dr Lee Green,BENCHMARK ACTUARIAL,Employee benefit valuation consulting fee,180.96,GBP,RCPT-72244
+INV-00251,15 Jan 2025,Ms Lindsey Rees,SNOWFLAKE DATA LTD,Analytics warehouse compute credits,1656.22,EUR,RCPT-14167
+INV-00252,28 Mar 2025,Catherine Morris,VIKING DIRECT REF:2148,Ergonomic desk mats and whiteboard markers,30.46,GBP,RCPT-54428
+INV-00253,2025-01-14,Lesley Wilson-Newman,VIKING DIRECT LTD,Ergonomic desk mats and whiteboard markers,83.37,GBP,RCPT-83804
+INV-00254,2025-01-06,Nigel Edwards,GCP BILLING INC,BigQuery and Kubernetes cluster usage,"$5,143.44",USD,RCPT-32500
+INV-00255,2025-02-28,Sarah Reed-Walsh,LINKEDIN MARKETING,B2B sponsored lead-gen campaign,€361.93,EUR,RCPT-28682
+INV-00256,2025-02-14,Catherine Morris,BT BUSINESS,Office broadband internet line,$50.61,USD,RCPT-31913
+INV-00257,15 Jan 2025,Miss Olivia Bryan,GITHUB COPILOT INC,Source code hosting and CI runners,£334.39,GBP,RCPT-49522
+INV-00258,31 Jan 2025,Nigel Edwards,BRITISH AIRWAYS,Return airfare for customer visit,£136.37,GBP,RCPT-87032
+INV-00259,2025-02-13,Mrs Julia Harris,VODAFONE UK,Corporate mobile data plan,182.59,USD,RCPT-59260
+INV-00260,2025-03-26,Bernard Wilkins,TAJ BENGALURU REF:6785,Executive offsite hotel booking,68.73,GBP,RCPT-63605
+INV-00261,04 Mar 2025,Mr William Gould,ADHOC CLEARING ENTRY 747,Temporary suspense account entry,48.44,GBP,RCPT-55212
+INV-00262,2025-02-21,Eleanor Baker,DELOITTE TAX INC,Quarterly statutory audit advisory,508.88,GBP,RCPT-51899
+INV-00263,14 Mar 2025,Catherine Morris,SANS SECURITY LABS REF:7629,Application security penetration testing course,523.42,USD,RCPT-64214
+INV-00264,07 Jan 2025,Ms Sheila Evans,BA FLIGHT LONDON INC,Return airfare for customer visit,583.33,GBP,RCPT-75562
+INV-00265,2025-03-03,Abdul Hopkins,ATLASSIAN JIRA INC,Engineering issue tracker licence,234.06,GBP,RCPT-21609
+INV-00266,2025-01-07,Mrs Pauline Fuller,DISHOOM LONDON,Team dinner after quarterly review,63.35,GBP,RCPT-79348
+INV-00267,22 Jan 2025,Megan Taylor,GARTNER SYMPOSIUM INC,IT leadership executive summit admission ticket,287.33,USD,RCPT-45260
+INV-00268,18 Feb 2025,Wayne Gough,PRET A MANGER INC,Working lunch during sprint planning,£63.97,GBP,RCPT-45955
+INV-00269,2025-03-07,Graham Wilkinson,VIKING DIRECT INC,Ergonomic desk mats and whiteboard markers,111.04,GBP,RCPT-29449
+INV-00270,2025-01-21,Bethan Oliver,MISC VENDOR 909,General expense settlement,25.35,GBP,RCPT-12702
+INV-00271,2025-02-24,Kathryn Hughes,ZOMATO ORDER,Working dinner for release support,35.57,GBP,RCPT-10632
+INV-00272,02 Jan 2025,Dr Lee Green,AWS EMEA LTD,Production cloud compute and S3 storage,£66.08,GBP,RCPT-22103
+INV-00273,10 Mar 2025,Abdul Hopkins,OREILLY MEDIA BOOKS INC,Technical architecture ebooks and learning pass,738.78,EUR,RCPT-98244
+INV-00274,20 Mar 2025,Geoffrey Griffin,TAJ BENGALURU LTD,Executive offsite hotel booking,387.95,EUR,RCPT-65739
+INV-00275,17 Mar 2025,Dylan Young,STARBUCKS COFFEE LTD,Coffee meeting with prospect,€123.42,EUR,RCPT-87265
+INV-00276,2025-01-09,Aaron Harrison,SNOWFLAKE COMPUTING INC,Analytics warehouse compute credits,"€1,970.58",EUR,RCPT-78601
+INV-00277,2025-01-15,Lesley Wilson-Newman,SUMMIT HR COUNSEL REF:7051,Employment handbook compliance legal review,£575.44,GBP,RCPT-50507
+INV-00278,29 Mar 2025,Lesley Wilson-Newman,LINKEDIN ADS REF:2120,B2B sponsored lead-gen campaign,198.4,GBP,RCPT-64116
+INV-00279,06 Mar 2025,Ms Jill Morley,BT BUSINESS REF:5102,Office broadband internet line,£61.90,GBP,RCPT-63008
+INV-00280,2025-02-28,Dr Paula Lloyd,VIKING DIRECT INC,Ergonomic desk mats and whiteboard markers,£151.18,GBP,RCPT-28255
+INV-00281,2025-03-12,Mrs Pauline Fuller,TAJ HOTELS,Executive offsite hotel booking,£121.81,GBP,RCPT-10147
+INV-00282,05 Mar 2025,Dylan Young,TAJ BENGALURU LTD,Executive offsite hotel booking,133.8,GBP,RCPT-27818
+INV-00283,2025-01-22,William Jennings,VODAFONE UK INC,Corporate mobile data plan,84.12,EUR,RCPT-69563
+INV-00284,31 Jan 2025,Tina Foster,BRITISH AIRWAYS INC,Return airfare for customer visit,90.92,GBP,RCPT-25229
+INV-00285,2025-01-28,Abdul Hopkins,SAFFRON TERRACE DINING REF:6363,Team celebration dinner after product launch,£88.23,GBP,RCPT-62111
+INV-00286,2025-02-07,Bethan Oliver,BT BUSINESS FIBRE LTD,Office broadband internet line,£28.18,GBP,RCPT-21174
+INV-00287,2025-01-09,Miss Olivia Bryan,BLUEBIRD TAXI COOP,Metered taxi ride from railway station to client HQ,469.89,GBP,RCPT-33039
+INV-00288,28 Feb 2025,William Jennings,SNOWFLAKE COMPUTING LTD,Analytics warehouse compute credits,1630.4,GBP,RCPT-79776
+INV-00289,22 Jan 2025,Frances Holmes-Lloyd,UNKNOWN COUNTERPARTY 455,Card settlement requiring receipt check,243.35,USD,RCPT-43888
+INV-00290,11 Feb 2025,Frances Holmes-Lloyd,CITYFIBRE BROADBAND INC,Dedicated symmetrical office fibre circuit,€95.95,EUR,RCPT-38673
+INV-00291,2025-02-14,Ms Sheila Evans,BRITISH AIRWAYS INC,Return airfare for customer visit,467.29,GBP,RCPT-92040
+INV-00292,28 Mar 2025,Mr William Gould,EVENTBRITE SPONSORSHIP INC,Developer meetup venue and event sponsorship,£330.85,GBP,RCPT-74378
+INV-00293,03 Mar 2025,William Jennings,LINKEDIN MARKETING INC,B2B sponsored lead-gen campaign,905.97,USD,RCPT-61673
+INV-00294,2025-03-13,Megan Taylor,VIKING SUPPLIES REF:7347,Ergonomic desk mats and whiteboard markers,€111.80,EUR,RCPT-30007
+INV-00295,11 Feb 2025,Catherine Morris,HARBOURVIEW RESIDENCE,Serviced apartment stay for week-long implementation,230.66,EUR,RCPT-45332
+INV-00296,05 Jan 2025,Dr Paula Lloyd,VIKING DIRECT INC,Ergonomic desk mats and whiteboard markers,97.24,GBP,RCPT-24267
+INV-00297,20 Mar 2025,Mrs Lauren Green,PWC CONSULTING INC,Transfer pricing and compliance review,222.11,GBP,RCPT-37456
+INV-00298,15 Jan 2025,Geoffrey Griffin,BA FLIGHT LONDON INC,Return airfare for customer visit,92.27,EUR,RCPT-93518
+INV-00299,17 Jan 2025,Miss Carole Woods,UDEMY BUSINESS REF:6847,Python and cloud certification training,37.46,GBP,RCPT-62385
+INV-00300,2025-02-19,Bernard Wilkins,VODAFONE BUSINESS,Corporate mobile data plan,$125.71,USD,RCPT-79624

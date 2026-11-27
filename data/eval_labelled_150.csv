@@ -1,0 +1,151 @@
+transaction_id,source_file,true_category,bucket,merchant_raw,description
+INV-00140,vendor_invoices.csv,Professional Services,rule,DELOITTE LLP LTD,Quarterly statutory audit advisory
+CC-00384,corporate_card.xlsx,Meals & Entertainment,rule,SQ *STARBUCKS UK,Coffee meeting with prospect
+INV-00008,vendor_invoices.csv,Telecom & Internet,llm,FIBERLINK CARRIER REF:1777,Secondary office leased line monthly invoice
+INV-00225,vendor_invoices.csv,Meals & Entertainment,rule,ZOMATO ORDER REF:1967,Working dinner for release support
+RMB-00270,reimbursements.xlsx,Meals & Entertainment,rule,SWIGGY INSTAMART REF:7191,Late evening team meal
+RMB-00191,reimbursements.xlsx,Meals & Entertainment,rule,Sq *Swiggy Instamart #165,Late evening team meal
+INV-00089,vendor_invoices.csv,Cloud & Infrastructure,llm,MONGODB ATLAS CLUSTER REF:4753,Managed document database cluster hosting
+RMB-00141,reimbursements.xlsx,Lodging,rule,TAJ BENGALURU LTD,Executive offsite hotel booking
+INV-00289,vendor_invoices.csv,Needs Review,ambiguous,UNKNOWN COUNTERPARTY 455,Card settlement requiring receipt check
+CC-00104,corporate_card.xlsx,Marketing & Events,rule,pos linkedin ads,B2B sponsored lead-gen campaign
+RMB-00137,reimbursements.xlsx,Telecom & Internet,rule,POS AIRTEL FIBER #778,Mobile roaming and office internet bill
+RMB-00209,reimbursements.xlsx,Professional Services,llm,POS HARBOURVIEW AUDITORS REF:7582,SOC2 Type II readiness assessment engagement
+RMB-00040,reimbursements.xlsx,Training & Conferences,rule,PAYPAL *UDEMY COURSE REF:8285,Python and cloud certification training
+CC-00357,corporate_card.xlsx,Professional Services,llm,paypal *harbourview auditors,SOC2 Type II readiness assessment engagement
+CC-00023,corporate_card.xlsx,Cloud & Infrastructure,rule,GCP BILLING REF:50202,BigQuery and Kubernetes cluster usage
+INV-00222,vendor_invoices.csv,Marketing & Events,rule,LINKEDIN ADS LTD,B2B sponsored lead-gen campaign
+CC-00107,corporate_card.xlsx,Meals & Entertainment,llm,POS NOODLE BAR EXPRESS,Late-night meal during production cutover
+CC-00346,corporate_card.xlsx,Marketing & Events,llm,adroll retargeting,Display retargeting campaign media spend
+RMB-00205,reimbursements.xlsx,Software & SaaS,llm,POS DATADOG MONITORING REF:2067,Application APM observability seat subscription
+RMB-00077,reimbursements.xlsx,Marketing & Events,rule,SQ *LINKEDIN ADS #996,B2B sponsored lead-gen campaign
+RMB-00135,reimbursements.xlsx,Needs Review,ambiguous,UNKNOWN COUNTERPARTY 55,Card settlement requiring receipt check
+CC-00207,corporate_card.xlsx,Travel,llm,POS MERIDIAN CHAUFFEURS #5903,Airport shuttle transfer for client summit
+RMB-00020,reimbursements.xlsx,Needs Review,ambiguous,ADHOC CLEARING ENTRY 320,Temporary suspense account entry
+INV-00023,vendor_invoices.csv,Cloud & Infrastructure,rule,SNOWFLAKE DATA REF:8823,Analytics warehouse compute credits
+RMB-00309,reimbursements.xlsx,Training & Conferences,llm,SANS SECURITY LABS,Application security penetration testing course
+RMB-00251,reimbursements.xlsx,Professional Services,rule,PAYPAL *DELOITTE TAX #514,Quarterly statutory audit advisory
+CC-00048,corporate_card.xlsx,Office Supplies,rule,debit viking supplies,Ergonomic desk mats and whiteboard markers
+CC-00386,corporate_card.xlsx,Needs Review,ambiguous,UNKNOWN COUNTERPARTY 346,Card settlement requiring receipt check
+RMB-00162,reimbursements.xlsx,Software & SaaS,rule,SQ *ZOOM PRO #543,Video conferencing annual seat
+INV-00027,vendor_invoices.csv,Meals & Entertainment,rule,STARBUCKS UK,Coffee meeting with prospect
+RMB-00184,reimbursements.xlsx,Travel,rule,LNER TICKET #560,Rail ticket London to Edinburgh
+RMB-00084,reimbursements.xlsx,Lodging,llm,Pos Maplewood Hotel Group,Standard single room for client onboarding trip
+INV-00035,vendor_invoices.csv,Office Supplies,llm,DESKWORKS ERGONOMICS INC,"Monitor risers, keyboard trays, and cable clips"
+INV-00105,vendor_invoices.csv,Training & Conferences,rule,COURSERA PLUS LTD,Data engineering online course seats
+RMB-00083,reimbursements.xlsx,Software & SaaS,llm,SQ *LOOM VIDEO MESSAGING REF:3100,Async screen recording team seats
+RMB-00112,reimbursements.xlsx,Lodging,llm,Pos Maplewood Hotel Group Ref:1203,Standard single room for client onboarding trip
+RMB-00128,reimbursements.xlsx,Software & SaaS,llm,Sq *Retool Internal Apps,Operations admin dashboard builder licence
+RMB-00129,reimbursements.xlsx,Professional Services,llm,SQ *HARBOURVIEW AUDITORS #184,SOC2 Type II readiness assessment engagement
+RMB-00180,reimbursements.xlsx,Meals & Entertainment,llm,Paypal *Harvest Roastery Cafe,Breakfast catering for morning partner briefing
+CC-00153,corporate_card.xlsx,Software & SaaS,rule,CRV*ATLASSIAN JIRA,Engineering issue tracker licence
+CC-00637,corporate_card.xlsx,Professional Services,rule,CRV*DELOITTE TAX #8728,Quarterly statutory audit advisory
+CC-00018,corporate_card.xlsx,Professional Services,rule,DELOITTE TAX 85674,Quarterly statutory audit advisory
+RMB-00142,reimbursements.xlsx,Travel,rule,PAYPAL *OLA OUTSTATION #144,Local cab commute to client office
+CC-00290,corporate_card.xlsx,Professional Services,rule,CARD PURCHASE DELOITTE TAX,Quarterly statutory audit advisory
+INV-00155,vendor_invoices.csv,Travel,rule,BRITISH AIRWAYS INC,Return airfare for customer visit
+RMB-00088,reimbursements.xlsx,Cloud & Infrastructure,rule,SQ *SNOWFLAKE DATA,Analytics warehouse compute credits
+CC-00430,corporate_card.xlsx,Cloud & Infrastructure,llm,mongodb atlas cluster 67767,Managed document database cluster hosting
+INV-00134,vendor_invoices.csv,Professional Services,llm,HARBOURVIEW AUDITORS INC,SOC2 Type II readiness assessment engagement
+INV-00049,vendor_invoices.csv,Office Supplies,rule,VIKING SUPPLIES INC,Ergonomic desk mats and whiteboard markers
+CC-00171,corporate_card.xlsx,Professional Services,llm,SQ *NORTHSTAR IP ATTORNEYS *6303,Trademark filing and patent advisory retainer
+CC-00622,corporate_card.xlsx,Office Supplies,rule,debit viking direct #6431,Ergonomic desk mats and whiteboard markers
+RMB-00413,reimbursements.xlsx,Telecom & Internet,rule,SQ *AIRTEL FIBER #950,Mobile roaming and office internet bill
+INV-00287,vendor_invoices.csv,Travel,llm,BLUEBIRD TAXI COOP,Metered taxi ride from railway station to client HQ
+INV-00111,vendor_invoices.csv,Cloud & Infrastructure,rule,SNOWFLAKE DATA REF:4709,Analytics warehouse compute credits
+INV-00234,vendor_invoices.csv,Office Supplies,rule,VIKING SUPPLIES LTD,Ergonomic desk mats and whiteboard markers
+CC-00363,corporate_card.xlsx,Marketing & Events,rule,DEBIT LINKEDIN ADS #4371,B2B sponsored lead-gen campaign
+RMB-00305,reimbursements.xlsx,Travel,rule,INDIGO AIRLINES #905,Domestic flight booking for site review
+RMB-00166,reimbursements.xlsx,Lodging,rule,PAYPAL *MARRIOTT HOTELS,2-night hotel stay for client workshop
+RMB-00228,reimbursements.xlsx,Telecom & Internet,llm,POS SKYNET ROAMING SIM,International eSIM data pack for business travel
+RMB-00397,reimbursements.xlsx,Lodging,llm,GRAND CENTRAL INN,Overnight lodging for regional sales kickoff
+RMB-00033,reimbursements.xlsx,Cloud & Infrastructure,llm,PAYPAL *CLOUDFLARE EDGE NET #724,"CDN bandwidth, DNS, and WAF protection billing"
+CC-00286,corporate_card.xlsx,Training & Conferences,rule,POS UDEMY BUSINESS REF:72851,Python and cloud certification training
+RMB-00160,reimbursements.xlsx,Marketing & Events,rule,Sq *Linkedin Marketing,B2B sponsored lead-gen campaign
+CC-00159,corporate_card.xlsx,Meals & Entertainment,llm,CARD PURCHASE SAFFRON TERRACE DINING 68085,Team celebration dinner after product launch
+CC-00555,corporate_card.xlsx,Needs Review,ambiguous,CASH ADVANCE SETTLEMENT 547,Unallocated petty cash clearing
+CC-00532,corporate_card.xlsx,Telecom & Internet,rule,card purchase bt business fibre,Office broadband internet line
+CC-00502,corporate_card.xlsx,Telecom & Internet,rule,CRV*VODAFONE BUSINESS *2264,Corporate mobile data plan
+CC-00282,corporate_card.xlsx,Telecom & Internet,rule,VODAFONE UK,Corporate mobile data plan
+INV-00138,vendor_invoices.csv,Travel,llm,MERIDIAN CHAUFFEURS LTD,Airport shuttle transfer for client summit
+CC-00433,corporate_card.xlsx,Training & Conferences,rule,COURSERA PLUS *8486,Data engineering online course seats
+INV-00082,vendor_invoices.csv,Meals & Entertainment,rule,PRET A MANGER,Working lunch during sprint planning
+CC-00590,corporate_card.xlsx,Marketing & Events,llm,POS BOOTHWORK EXHIBITIONS,Trade show display banner and stand fabrication
+RMB-00294,reimbursements.xlsx,Training & Conferences,rule,COURSERA ENTERPRISE #327,Data engineering online course seats
+CC-00483,corporate_card.xlsx,Office Supplies,rule,pos staples uk ref:89319,"Printer paper, notebooks, and stationery"
+INV-00057,vendor_invoices.csv,Cloud & Infrastructure,rule,GCP BILLING INC,BigQuery and Kubernetes cluster usage
+CC-00311,corporate_card.xlsx,Cloud & Infrastructure,rule,MICROSOFT AZURE 53160,Managed database and VM hosting
+CC-00405,corporate_card.xlsx,Lodging,rule,CRV*PREMIER INN MANCHESTER REF:15122,Regional office visit hotel stay
+RMB-00021,reimbursements.xlsx,Needs Review,ambiguous,CASH ADVANCE SETTLEMENT 788,Unallocated petty cash clearing
+INV-00024,vendor_invoices.csv,Lodging,llm,GRAND CENTRAL INN REF:4175,Overnight lodging for regional sales kickoff
+INV-00183,vendor_invoices.csv,Telecom & Internet,llm,SKYNET ROAMING SIM LTD,International eSIM data pack for business travel
+CC-00585,corporate_card.xlsx,Training & Conferences,rule,crv*udemy business *2893,Python and cloud certification training
+CC-00065,corporate_card.xlsx,Training & Conferences,rule,pos coursera enterprise 84943,Data engineering online course seats
+INV-00070,vendor_invoices.csv,Lodging,rule,TAJ BENGALURU,Executive offsite hotel booking
+RMB-00340,reimbursements.xlsx,Meals & Entertainment,llm,OLIVE GROVE DELI REF:5278,Sandwiches and refreshments for quarterly workshop
+CC-00147,corporate_card.xlsx,Software & SaaS,llm,PAYPAL *DOCUSIGN ESIGNATURE #9071,Contract digital signature workflow seats
+CC-00443,corporate_card.xlsx,Travel,rule,DEBIT LNER TICKET REF:81819,Rail ticket London to Edinburgh
+INV-00128,vendor_invoices.csv,Training & Conferences,rule,UDEMY BUSINESS,Python and cloud certification training
+CC-00415,corporate_card.xlsx,Office Supplies,llm,pos monogram print shop ref:60930,Bound onboarding handbooks and laminated badges
+CC-00644,corporate_card.xlsx,Cloud & Infrastructure,rule,paypal *microsoft azure #7605,Managed database and VM hosting
+RMB-00178,reimbursements.xlsx,Professional Services,rule,SQ *DELOITTE LLP REF:9177,Quarterly statutory audit advisory
+CC-00472,corporate_card.xlsx,Software & SaaS,llm,DATADOG MONITORING 42421,Application APM observability seat subscription
+RMB-00042,reimbursements.xlsx,Travel,llm,PAYPAL *AVIS FLEET RENTALS #258,Compact rental car for three-day dealer tour
+CC-00157,corporate_card.xlsx,Training & Conferences,llm,SQ *GARTNER SYMPOSIUM 69020,IT leadership executive summit admission ticket
+CC-00042,corporate_card.xlsx,Professional Services,rule,SQ *DELOITTE LLP *5067,Quarterly statutory audit advisory
+INV-00087,vendor_invoices.csv,Meals & Entertainment,llm,COPPER KETTLE BISTRO INC,Client hospitality lunch with enterprise account lead
+CC-00493,corporate_card.xlsx,Cloud & Infrastructure,rule,DEBIT GOOGLE CLOUD #9179,BigQuery and Kubernetes cluster usage
+CC-00460,corporate_card.xlsx,Meals & Entertainment,rule,card purchase starbucks india 11244,Coffee meeting with prospect
+CC-00176,corporate_card.xlsx,Professional Services,rule,deloitte llp #5979,Quarterly statutory audit advisory
+INV-00005,vendor_invoices.csv,Cloud & Infrastructure,llm,HETZNER ONLINE GMBH INC,Dedicated bare-metal build server rental
+RMB-00006,reimbursements.xlsx,Lodging,rule,HILTON HOTELS #289,Overnight accommodation for conference
+RMB-00176,reimbursements.xlsx,Needs Review,ambiguous,GENERAL EXPENSE REF 419,Ad-hoc operational disbursement
+CC-00095,corporate_card.xlsx,Telecom & Internet,rule,VODAFONE UK *3140,Corporate mobile data plan
+CC-00250,corporate_card.xlsx,Office Supplies,rule,SQ *STAPLES OFFICE REF:36560,"Printer paper, notebooks, and stationery"
+RMB-00011,reimbursements.xlsx,Travel,rule,Sq *Indigo Flight Ref:5276,Domestic flight booking for site review
+CC-00492,corporate_card.xlsx,Marketing & Events,rule,POS LINKEDIN MARKETING *3917,B2B sponsored lead-gen campaign
+INV-00110,vendor_invoices.csv,Software & SaaS,rule,ATLASSIAN JIRA LTD,Engineering issue tracker licence
+CC-00071,corporate_card.xlsx,Telecom & Internet,llm,CRV*CITYFIBRE BROADBAND #3451,Dedicated symmetrical office fibre circuit
+RMB-00391,reimbursements.xlsx,Office Supplies,rule,SQ *STAPLES UK #337,"Printer paper, notebooks, and stationery"
+INV-00018,vendor_invoices.csv,Telecom & Internet,rule,VODAFONE BUSINESS,Corporate mobile data plan
+CC-00591,corporate_card.xlsx,Office Supplies,rule,POS VIKING SUPPLIES *4021,Ergonomic desk mats and whiteboard markers
+RMB-00386,reimbursements.xlsx,Marketing & Events,llm,PAYPAL *SWAGDROP MERCHANDISE #943,Branded hoodies and tote bags for summit booth
+INV-00141,vendor_invoices.csv,Travel,rule,BA FLIGHT LONDON INC,Return airfare for customer visit
+CC-00212,corporate_card.xlsx,Meals & Entertainment,rule,PRET COFFEE #9797,Working lunch during sprint planning
+CC-00562,corporate_card.xlsx,Software & SaaS,rule,POS NOTION LABS,Knowledge base SaaS seats
+INV-00267,vendor_invoices.csv,Training & Conferences,llm,GARTNER SYMPOSIUM INC,IT leadership executive summit admission ticket
+CC-00091,corporate_card.xlsx,Professional Services,rule,sq *deloitte llp 37222,Quarterly statutory audit advisory
+RMB-00462,reimbursements.xlsx,Office Supplies,rule,POS STAPLES UK REF:5114,"Printer paper, notebooks, and stationery"
+INV-00235,vendor_invoices.csv,Marketing & Events,rule,LINKEDIN ADS INC,B2B sponsored lead-gen campaign
+CC-00390,corporate_card.xlsx,Marketing & Events,rule,SQ *LINKEDIN ADS 18569,B2B sponsored lead-gen campaign
+CC-00589,corporate_card.xlsx,Cloud & Infrastructure,llm,HETZNER ONLINE GMBH #9535,Dedicated bare-metal build server rental
+CC-00368,corporate_card.xlsx,Software & SaaS,rule,SQ *ZOOM VIDEO #7942,Video conferencing annual seat
+CC-00625,corporate_card.xlsx,Training & Conferences,llm,CRV*PYCON TICKET OFFICE *8723,Annual Python developer conference attendee pass
+CC-00267,corporate_card.xlsx,Travel,rule,CRV*TFL TRAVEL CHARGE *5788,Underground transit fare
+INV-00172,vendor_invoices.csv,Lodging,rule,TAJ BENGALURU,Executive offsite hotel booking
+CC-00163,corporate_card.xlsx,Lodging,rule,POS MARRIOTT LONDON,2-night hotel stay for client workshop
+CC-00099,corporate_card.xlsx,Needs Review,ambiguous,MISC VENDOR 855,General expense settlement
+RMB-00022,reimbursements.xlsx,Needs Review,ambiguous,GENERAL EXPENSE REF 704,Ad-hoc operational disbursement
+CC-00631,corporate_card.xlsx,Travel,llm,paypal *skyway regional shuttle ref:62350,Intercity coach fare for regional site inspection
+RMB-00069,reimbursements.xlsx,Training & Conferences,llm,SQ *KUBECON SUMMIT PASS #119,Cloud-native engineering conference registration
+CC-00305,corporate_card.xlsx,Training & Conferences,rule,PAYPAL *UDEMY COURSE *7788,Python and cloud certification training
+CC-00451,corporate_card.xlsx,Telecom & Internet,llm,CLEARWAVE WIRELESS,Backup 5G failover router connectivity plan
+CC-00463,corporate_card.xlsx,Office Supplies,llm,CRV*ARCHWAY TONER DEPOT #9437,Replacement laser printer cartridges and labels
+CC-00179,corporate_card.xlsx,Software & SaaS,rule,paypal *atlassian jira,Engineering issue tracker licence
+RMB-00457,reimbursements.xlsx,Lodging,rule,MARRIOTT HOTELS #244,2-night hotel stay for client workshop
+CC-00645,corporate_card.xlsx,Software & SaaS,rule,PAYPAL *GITHUB ENTERPRISE REF:32671,Source code hosting and CI runners
+CC-00325,corporate_card.xlsx,Telecom & Internet,rule,card purchase bt business #6169,Office broadband internet line
+RMB-00505,reimbursements.xlsx,Marketing & Events,llm,PAYPAL *ADROLL RETARGETING #718,Display retargeting campaign media spend
+CC-00152,corporate_card.xlsx,Telecom & Internet,rule,BT BUSINESS FIBRE REF:51383,Office broadband internet line
+RMB-00026,reimbursements.xlsx,Office Supplies,llm,POS CRAFTBOX PACKAGING REF:7390,"Shipping cartons, packing tape, and mailers"
+CC-00596,corporate_card.xlsx,Lodging,rule,CARD PURCHASE MARRIOTT LONDON 46194,2-night hotel stay for client workshop
+INV-00074,vendor_invoices.csv,Needs Review,ambiguous,GENERAL EXPENSE REF 505,Ad-hoc operational disbursement
+CC-00512,corporate_card.xlsx,Meals & Entertainment,rule,SQ *STARBUCKS INDIA #8616,Coffee meeting with prospect
+RMB-00045,reimbursements.xlsx,Marketing & Events,llm,PAYPAL *EVENTBRITE SPONSORSHIP #311,Developer meetup venue and event sponsorship
+INV-00071,vendor_invoices.csv,Software & SaaS,rule,ATLASSIAN JIRA,Engineering issue tracker licence
+RMB-00334,reimbursements.xlsx,Office Supplies,llm,POS DESKWORKS ERGONOMICS,"Monitor risers, keyboard trays, and cable clips"
+CC-00275,corporate_card.xlsx,Lodging,llm,harbourview residence ref:56844,Serviced apartment stay for week-long implementation
+INV-00152,vendor_invoices.csv,Marketing & Events,rule,LINKEDIN MARKETING REF:3823,B2B sponsored lead-gen campaign
+INV-00084,vendor_invoices.csv,Travel,rule,BA FLIGHT LONDON INC,Return airfare for customer visit
+RMB-00395,reimbursements.xlsx,Software & SaaS,rule,SQ *NOTION LABS #401,Knowledge base SaaS seats
+INV-00029,vendor_invoices.csv,Cloud & Infrastructure,rule,AMAZON WEB SERVICES LTD,Production cloud compute and S3 storage
