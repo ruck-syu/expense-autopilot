@@ -1,0 +1,307 @@
+base_currency: "GBP"
+confidence_threshold: 0.7
+
+fx_rates_to_gbp:
+  GBP: 1.0
+  INR: 0.0094
+  USD: 0.79
+  EUR: 0.85
+  SGD: 0.59
+
+fx_rates_to_inr:
+  INR: 1.0
+  GBP: 106.38
+  USD: 84.0
+  EUR: 90.5
+  SGD: 62.7
+
+categories:
+  - "Travel"
+  - "Meals & Entertainment"
+  - "Software & SaaS"
+  - "Office Supplies"
+  - "Cloud & Infrastructure"
+  - "Professional Services"
+  - "Lodging"
+  - "Telecom & Internet"
+  - "Marketing & Events"
+  - "Training & Conferences"
+
+cost_centres:
+  - "Engineering"
+  - "Sales & BD"
+  - "Operations"
+  - "Finance & Admin"
+  - "People & HR"
+  - "Marketing"
+  - "Executive"
+  - "Unassigned"
+
+policy_limits_gbp:
+  Travel: 800.0
+  "Meals & Entertainment": 150.0
+  "Software & SaaS": 500.0
+  "Office Supplies": 250.0
+  "Cloud & Infrastructure": 2500.0
+  "Professional Services": 3000.0
+  Lodging: 450.0
+  "Telecom & Internet": 200.0
+  "Marketing & Events": 1500.0
+  "Training & Conferences": 1000.0
+
+anomaly_settings:
+  duplicate_window_days: 3
+  weekend_days: [5, 6]
+
+rules:
+  - name: "Uber"
+    pattern: "UBER*"
+    match_type: "glob"
+    category: "Travel"
+    cost_centre: "Sales & BD"
+    learned: false
+
+  - name: "Ola Cabs"
+    pattern: "(?i)\\bola(\\s*cabs?)?\\b"
+    match_type: "regex"
+    category: "Travel"
+    cost_centre: "Operations"
+    learned: false
+
+  - name: "British Airways"
+    pattern: "(?i)\\b(ba|british\\s+airways)\\b"
+    match_type: "regex"
+    category: "Travel"
+    cost_centre: "Sales & BD"
+    learned: false
+
+  - name: "IndiGo Airlines"
+    pattern: "INDIGO*"
+    match_type: "glob"
+    category: "Travel"
+    cost_centre: "Engineering"
+    learned: false
+
+  - name: "LNER Rail"
+    pattern: "LNER*"
+    match_type: "glob"
+    category: "Travel"
+    cost_centre: "Operations"
+    learned: false
+
+  - name: "Transport for London"
+    pattern: "(?i)\\b(tfl|transport\\s+for\\s+london)\\b"
+    match_type: "regex"
+    category: "Travel"
+    cost_centre: "Operations"
+    learned: false
+
+  - name: "Pret A Manger"
+    pattern: "PRET*"
+    match_type: "glob"
+    category: "Meals & Entertainment"
+    cost_centre: "Operations"
+    learned: false
+
+  - name: "Starbucks"
+    pattern: "STARBUCKS*"
+    match_type: "glob"
+    category: "Meals & Entertainment"
+    cost_centre: "Sales & BD"
+    learned: false
+
+  - name: "Dishoom"
+    pattern: "DISHOOM*"
+    match_type: "glob"
+    category: "Meals & Entertainment"
+    cost_centre: "Sales & BD"
+    learned: false
+
+  - name: "Zomato"
+    pattern: "ZOMATO*"
+    match_type: "glob"
+    category: "Meals & Entertainment"
+    cost_centre: "Engineering"
+    learned: false
+
+  - name: "Swiggy"
+    pattern: "SWIGGY*"
+    match_type: "glob"
+    category: "Meals & Entertainment"
+    cost_centre: "Engineering"
+    learned: false
+
+  - name: "Slack"
+    pattern: "SLACK*"
+    match_type: "glob"
+    category: "Software & SaaS"
+    cost_centre: "Operations"
+    learned: false
+
+  - name: "Figma"
+    pattern: "FIGMA*"
+    match_type: "glob"
+    category: "Software & SaaS"
+    cost_centre: "Engineering"
+    learned: false
+
+  - name: "Notion"
+    pattern: "NOTION*"
+    match_type: "glob"
+    category: "Software & SaaS"
+    cost_centre: "Operations"
+    learned: false
+
+  - name: "Atlassian"
+    pattern: "ATLASSIAN*"
+    match_type: "glob"
+    category: "Software & SaaS"
+    cost_centre: "Engineering"
+    learned: false
+
+  - name: "GitHub"
+    pattern: "GITHUB*"
+    match_type: "glob"
+    category: "Software & SaaS"
+    cost_centre: "Engineering"
+    learned: false
+
+  - name: "Linear"
+    pattern: "LINEAR*"
+    match_type: "glob"
+    category: "Software & SaaS"
+    cost_centre: "Engineering"
+    learned: false
+
+  - name: "Zoom"
+    pattern: "ZOOM*"
+    match_type: "glob"
+    category: "Software & SaaS"
+    cost_centre: "Operations"
+    learned: false
+
+  - name: "Amazon Web Services"
+    pattern: "(?i)\\b(aws|amazon\\s+web\\s+services)\\b"
+    match_type: "regex"
+    category: "Cloud & Infrastructure"
+    cost_centre: "Engineering"
+    learned: false
+
+  - name: "Google Cloud"
+    pattern: "(?i)\\b(google\\s+cloud|gcp)\\b"
+    match_type: "regex"
+    category: "Cloud & Infrastructure"
+    cost_centre: "Engineering"
+    learned: false
+
+  - name: "Microsoft Azure"
+    pattern: "(?i)\\b(microsoft\\s+azure|azure)\\b"
+    match_type: "regex"
+    category: "Cloud & Infrastructure"
+    cost_centre: "Engineering"
+    learned: false
+
+  - name: "Snowflake"
+    pattern: "SNOWFLAKE*"
+    match_type: "glob"
+    category: "Cloud & Infrastructure"
+    cost_centre: "Engineering"
+    learned: false
+
+  - name: "Staples"
+    pattern: "STAPLES*"
+    match_type: "glob"
+    category: "Office Supplies"
+    cost_centre: "Operations"
+    learned: false
+
+  - name: "Viking Direct"
+    pattern: "VIKING*"
+    match_type: "glob"
+    category: "Office Supplies"
+    cost_centre: "Operations"
+    learned: false
+
+  - name: "Marriott"
+    pattern: "MARRIOTT*"
+    match_type: "glob"
+    category: "Lodging"
+    cost_centre: "Sales & BD"
+    learned: false
+
+  - name: "Hilton"
+    pattern: "HILTON*"
+    match_type: "glob"
+    category: "Lodging"
+    cost_centre: "Sales & BD"
+    learned: false
+
+  - name: "Premier Inn"
+    pattern: "PREMIER INN*"
+    match_type: "glob"
+    category: "Lodging"
+    cost_centre: "Operations"
+    learned: false
+
+  - name: "Taj Hotels"
+    pattern: "TAJ*"
+    match_type: "glob"
+    category: "Lodging"
+    cost_centre: "Executive"
+    learned: false
+
+  - name: "Vodafone"
+    pattern: "VODAFONE*"
+    match_type: "glob"
+    category: "Telecom & Internet"
+    cost_centre: "Operations"
+    learned: false
+
+  - name: "BT Business"
+    pattern: "BT BUSINESS*"
+    match_type: "glob"
+    category: "Telecom & Internet"
+    cost_centre: "Operations"
+    learned: false
+
+  - name: "Airtel"
+    pattern: "AIRTEL*"
+    match_type: "glob"
+    category: "Telecom & Internet"
+    cost_centre: "Operations"
+    learned: false
+
+  - name: "Deloitte"
+    pattern: "DELOITTE*"
+    match_type: "glob"
+    category: "Professional Services"
+    cost_centre: "Finance & Admin"
+    learned: false
+
+  - name: "PwC"
+    pattern: "PWC*"
+    match_type: "glob"
+    category: "Professional Services"
+    cost_centre: "Finance & Admin"
+    learned: false
+
+  - name: "LinkedIn Ads"
+    pattern: "LINKEDIN*"
+    match_type: "glob"
+    category: "Marketing & Events"
+    cost_centre: "Marketing"
+    learned: false
+
+  - name: "Coursera"
+    pattern: "COURSERA*"
+    match_type: "glob"
+    category: "Training & Conferences"
+    cost_centre: "People & HR"
+    learned: false
+
+  - name: "Udemy"
+    pattern: "UDEMY*"
+    match_type: "glob"
+    category: "Training & Conferences"
+    cost_centre: "People & HR"
+    learned: false

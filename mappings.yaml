@@ -1,0 +1,177 @@
+sources:
+  corporate_card:
+    file_patterns:
+      - "*card*"
+      - "*corporate*"
+    sheet_name: 0
+    default_currency: "GBP"
+    date_formats:
+      - "%d/%m/%Y"
+      - "%d-%m-%Y"
+      - "%Y-%m-%d"
+      - "%d/%m/%y"
+    columns:
+      transaction_id:
+        - "Transaction ID"
+        - "Txn ID"
+        - "Card Txn Ref"
+        - "Reference"
+        - "Trans ID"
+      date:
+        - "Transaction Date"
+        - "Posting Date"
+        - "Txn Date"
+        - "Date"
+      employee:
+        - "Cardholder Name"
+        - "Cardholder"
+        - "Employee Name"
+        - "Employee"
+        - "Staff Name"
+      merchant:
+        - "Merchant Name"
+        - "Merchant"
+        - "Merchant/Payee"
+        - "Payee"
+        - "Vendor"
+      description:
+        - "Description"
+        - "Transaction Description"
+        - "Memo"
+        - "Narrative"
+        - "Notes"
+      amount:
+        - "Amount"
+        - "Billing Amount"
+        - "Transaction Amount"
+        - "Spend"
+        - "Debit"
+      currency:
+        - "Currency"
+        - "Billing Currency"
+        - "Txn Currency"
+        - "CCY"
+      receipt_id:
+        - "Receipt ID"
+        - "Receipt Ref"
+        - "Receipt No"
+        - "Attachment ID"
+        - "Receipt"
+
+  reimbursements:
+    file_patterns:
+      - "*reimburse*"
+      - "*claim*"
+    sheet_name: 0
+    default_currency: "INR"
+    date_formats:
+      - "%m/%d/%Y"
+      - "%d-%m-%Y"
+      - "%Y-%m-%d"
+      - "%d/%m/%Y"
+    columns:
+      transaction_id:
+        - "Claim ID"
+        - "Expense ID"
+        - "Reimbursement ID"
+        - "Transaction ID"
+        - "Ref No"
+      date:
+        - "Expense Date"
+        - "Claim Date"
+        - "Submitted Date"
+        - "Date"
+      employee:
+        - "Employee"
+        - "Employee Name"
+        - "Claimant"
+        - "Submitted By"
+        - "Staff"
+      merchant:
+        - "Merchant"
+        - "Vendor"
+        - "Payee"
+        - "Merchant Name"
+        - "Supplier"
+      description:
+        - "Purpose"
+        - "Business Purpose"
+        - "Description"
+        - "Expense Details"
+        - "Remarks"
+      amount:
+        - "Claim Amount"
+        - "Amount"
+        - "Total Amount"
+        - "Reimbursable Amount"
+        - "Total"
+      currency:
+        - "Currency"
+        - "Claim Currency"
+        - "CCY"
+        - "Curr"
+      receipt_id:
+        - "Receipt Number"
+        - "Receipt ID"
+        - "Receipt Ref"
+        - "Voucher No"
+        - "Bill No"
+
+  vendor_invoices:
+    file_patterns:
+      - "*vendor*"
+      - "*invoice*"
+    sheet_name: 0
+    default_currency: "GBP"
+    date_formats:
+      - "%Y-%m-%d"
+      - "%d %b %Y"
+      - "%d %B %Y"
+      - "%d/%m/%Y"
+    columns:
+      transaction_id:
+        - "Invoice Number"
+        - "Invoice No"
+        - "Invoice ID"
+        - "Inv Ref"
+        - "Transaction ID"
+      date:
+        - "Invoice Date"
+        - "Issue Date"
+        - "Billing Date"
+        - "Date"
+      employee:
+        - "Requested By"
+        - "Approver"
+        - "Owner"
+        - "Employee"
+        - "Department Contact"
+      merchant:
+        - "Vendor Name"
+        - "Supplier Name"
+        - "Supplier"
+        - "Vendor"
+        - "Merchant"
+      description:
+        - "Line Item Description"
+        - "Service Description"
+        - "Description"
+        - "Details"
+        - "Memo"
+      amount:
+        - "Invoice Total"
+        - "Total Due"
+        - "Net Amount"
+        - "Amount"
+        - "Gross Amount"
+      currency:
+        - "Invoice Currency"
+        - "Currency"
+        - "CCY"
+        - "Curr"
+      receipt_id:
+        - "PO Number"
+        - "Receipt ID"
+        - "Document Ref"
+        - "Attachment Ref"
+        - "Voucher ID"
